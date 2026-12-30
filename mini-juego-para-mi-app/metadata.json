@@ -1,0 +1,6 @@
+{
+  "name": "Pesca en Golfo San Matías",
+  "description": "Videojuego arcade móvil de pesca competitiva cenital en el Golfo San Matías con desafío diario, jefes 3D, combos, rachas, rangos y ranking en línea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
